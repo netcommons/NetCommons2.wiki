@@ -8,3 +8,7 @@ Welcome to the NetCommons2400 wiki!
 ## Git運用時の問題など
 
 [[Unstaged changes が出た場合]]
+
+## 仕様の確認など
+
+[[承認待ちユーザに対する仕様の確認]]

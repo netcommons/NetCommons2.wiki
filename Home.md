@@ -8,7 +8,8 @@ Welcome to the NetCommons2400 wiki!
 
 ## Git運用時の問題など
 
-[[Unstaged changes が出た場合]]
+[[Unstaged changes が出た場合]]  
+[[リモートのリポジトリを削除する方法]]
 
 ## 仕様の確認など
 

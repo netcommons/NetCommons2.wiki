@@ -22,4 +22,19 @@ pull requestについては、実際に試してみて頂いたところ、う�
 などをちょこちょこ見てみると、なんかやり方が違うような気がします。  
 まずは、案を少し考えてみます。
 
-リリースごとにマージすれば良い？？
+参考（分かりやすかった）  
+[http://kotas.hatenablog.jp/entry/2012/11/22/000046](http://kotas.hatenablog.jp/entry/2012/11/22/000046)
+
+Case１：リリース毎にmasterブランチでdevelopブランチとマージ（Fast-Forward）する  
+　　developブランチを削除すると直接masterにコミットするのと変わらない。  
+　　　　→じゃー、developブランチいらないのでは？？  
+　　　　→そもそも、developブランチを削除しちゃいけない？？
+
+Case２：リリース毎にmasterブランチでdevelopブランチとマージ（Non Fast-Forward）する  
+　　いい感じがする。  
+　　　　→そもそも、developブランチを削除しちゃいけないとすると、Fast-Forwardマージと変わらない？？
+
+Case３：リリース毎にdevelopブランチをmasterブランチにリベースする
+　　コミット情報が変わってしまう。
+　　　　→うーん。。なんかダメっぽい。
+

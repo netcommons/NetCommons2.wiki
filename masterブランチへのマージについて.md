@@ -25,12 +25,12 @@ pull requestについては、実際に試してみて頂いたところ、う�
 参考（分かりやすかった）  
 [http://kotas.hatenablog.jp/entry/2012/11/22/000046](http://kotas.hatenablog.jp/entry/2012/11/22/000046)
 
-Case１：リリース毎にmasterブランチでdevelopブランチとマージ（Fast-Forward）する  
+Case１：リリース毎にdevelopブランチをmasterブランチにマージ（Fast-Forward）する  
 　　developブランチを削除すると直接masterにコミットするのと変わらない。  
 　　　　→じゃー、developブランチいらないのでは？？  
 　　　　→そもそも、developブランチを削除しちゃいけない？？
 
-Case２：リリース毎にmasterブランチでdevelopブランチとマージ（Non Fast-Forward）する  
+Case２：リリース毎にdevelopブランチをmasterブランチにマージ（Non Fast-Forward）する  
 　　いい感じがする。  
 　　　　→そもそも、developブランチを削除しちゃいけないとすると、Fast-Forwardマージと変わらない？？
 
@@ -42,8 +42,8 @@ developブランチをリリース毎に作り直すイメージで考えてい�
 これが、間違っていた気がします。
 
 * developブランチは現状のまま、開発用ブランチとして継続する。
-* masterブランチは、リリース毎にdevelopブランチとマージする。
-* masterブランチとdevelopブランチをマージ後にリリースバージョンのタグを付ける。
+* masterブランチは、リリース毎にdevelopブランチをマージする。
+* masterブランチにdevelopブランチをマージした後、リリースバージョンのタグを付ける。
 
 というやり方でいきたいと思います。
 

@@ -28,18 +28,23 @@ Welcome to the NetCommons2400 wiki!
 
 ### NetCommons2 コアパッケージ
 
-* zipパッケージ
-    * [NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.4.2.1.zip)
-    * xxx
-* tarパッケージ
-    * [NetCommons-2.4.2.1.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)
-    * xxx
+[NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.4.2.1.zip)<br>
+[NetCommons-2.4.2.1.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)
+
 * 修正パッチ
     * 2421-1
         * SecurityManager.zip
         * 詳細
     * 2421-2
+        * xxx
     * xxx
+* コアパッケージ差分
+    * zip
+        * NetCommons-2.0.1.0_to_2.1.0.0.zip
+        * xxx
+    * tar
+        * NetCommons-2.0.1.0_to_2.1.0.0.tar.gz
+        * xxx
 
 ### 拡張モジュール （NetCommons2対応）
 
@@ -51,8 +56,15 @@ Welcome to the NetCommons2400 wiki!
 
 ### NC1->NC2移行ツール（NCMigration）
 
-* NCMigration1.0.3.tar.gz
-* NCMigration1.0.3.zip
-* NetCommons1差分
+NCMigration1.0.3.zip<br>
+NCMigration1.0.3.tar.gz
+
+* NetCommons1コアパッケージ差分
+    * NetCommons-1.0.0_to_1.0.3.zip
+    * NetCommons-1.0.3_to_1.0.8.zip
+    * NetCommons-1.0.8_to_1.0.10.zip
+    * NetCommons-1.0.10_to_1.0.11.zip
+    * upgrade-1.1.1.zip
+    * NetCommons-1.1.0_to_1.1.2.zip
+    * NetCommons-1.1.2_to_1.1.3.zip
     * NetCommons-1.1.3_to_1.1.4.zip
-    * xxx

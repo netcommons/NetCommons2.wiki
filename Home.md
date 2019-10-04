@@ -30,4 +30,4 @@ Welcome to the NetCommons2400 wiki!
     * zipパッケージ
         * [NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.4.2.1.zip)
     * tarパッケージ
-        * [NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)
+        * [NetCommons-2.4.2.1.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)

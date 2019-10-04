@@ -25,3 +25,9 @@ Welcome to the NetCommons2400 wiki!
 [[お知らせモジュール]]
 
 ## ダウンロード
+
+* コアパッケージ （NetCommons2パッケージ）
+    * zipパッケージ
+        * [NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.4.2.1.zip)
+    * tarパッケージ
+        * [NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)

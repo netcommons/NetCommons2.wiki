@@ -45,22 +45,22 @@ Welcome to the NetCommons2400 wiki!
 * 修正パッチ
     * 2421-1
         * [SecurityManager.zip](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-1/SecurityManager.zip)
-        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-1/SecurityManager.png)
+        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-1/SecurityManager.PNG)
     * 2421-2
         * [textareamain.zip](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-2/textareamain.zip)
-        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-2/textareamain.png)
+        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-2/textareamain.PNG)
     * 2421-3
         * [UserActionAdminSeldelete.zip](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-3/UserActionAdminSeldelete.zip)
-        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-3/UserActionAdminSeldelete.png)
+        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-3/UserActionAdminSeldelete.PNG)
     * 2421-4
         * [define.inc.zip](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-4/define.inc.zip)
-        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-4/define.inc.png)
+        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-4/define.inc.PNG)
     * 2421-5
         * [Validator_ItemsInputs.zip](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-5/Validator_ItemsInputs.zip)
-        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-5/Validator_ItemsInputs.png)
+        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-5/Validator_ItemsInputs.PNG)
     * 2421-6
         * [mobile_smart.zip](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-6/mobile_smart.zip)
-        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-6/mobile_smart.png)
+        * [詳細](https://github.com/netcommons/NetCommons2/wiki/download/package_patch/2421-6/mobile_smart.PNG)
 * コアパッケージ差分
     * zip
         * [NetCommons-2.0.1.0_to_2.1.0.0.zip](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.0.1.0_to_2.1.0.0.zip)

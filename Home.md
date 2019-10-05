@@ -39,7 +39,8 @@ Welcome to the NetCommons2400 wiki!
 ### NetCommons2 コアパッケージ
 
 [NetCommons-2.4.2.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.4.2.1.zip)<br>
-[NetCommons-2.4.2.1.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)
+[NetCommons-2.4.2.1.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/tar_package/NetCommons-2.4.2.1.tar.gz)<br>
+[詳細](https://github.com/netcommons/NetCommons2/wiki/download/zip_package/NetCommons-2.4.2.1.png)
 
 * 修正パッチ
     * 2421-1
@@ -82,15 +83,22 @@ Welcome to the NetCommons2400 wiki!
 ### 移行ツール（NC1->NC2）
 
 [NCMigration1.0.3.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NCMigration1.0.3.zip)<br>
-[NCMigration1.0.3.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NCMigration1.0.3.tar.gz)
+[NCMigration1.0.3.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NCMigration1.0.3.tar.gz)<br>
+[移行方法（1.xから2.4.0.xへ）](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NCMigration.png)
 
 ### NetCommons1コアパッケージ差分
  
 * [NetCommons-1.0.0_to_1.0.3.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.0_to_1.0.3.zip)
 * [NetCommons-1.0.3_to_1.0.8.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.3_to_1.0.8.zip)
 * [NetCommons-1.0.8_to_1.0.10.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.8_to_1.0.10.zip)
+    * [アップデート方法](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.8_to_1.0.10.png)
 * [NetCommons-1.0.10_to_1.0.11.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.10_to_1.0.11.zip)
-* [upgrade-1.1.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/upgrade-1.1.1.zip) NC1.0.11 -> NC1.1.0 ?
+* [upgrade-1.1.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/upgrade-1.1.1.zip)
+    * NC1.0.11 -> NC1.1.0 ?
+    * [アップデート方法?](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/upgrade-1.1.1.png)
 * [NetCommons-1.1.0_to_1.1.2.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.0_to_1.1.2.zip)
+    * [アップデート方法](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.0_to_1.1.2.png)
 * [NetCommons-1.1.2_to_1.1.3.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.2_to_1.1.3.zip)
+    * [アップデート方法](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.2_to_1.1.3.png)
 * [NetCommons-1.1.3_to_1.1.4.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.3_to_1.1.4.zip)
+    * [アップデート方法](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.3_to_1.1.4.png)

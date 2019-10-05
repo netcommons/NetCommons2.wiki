@@ -46,7 +46,7 @@ Welcome to the NetCommons2400 wiki!
         * NetCommons-2.0.1.0_to_2.1.0.0.tar.gz
         * xxx
 
-### 拡張モジュール （NetCommons2対応）
+### 拡張モジュール
 
 * ブログパーツ
     * blogparts-2.4.0.2.zip
@@ -54,17 +54,17 @@ Welcome to the NetCommons2400 wiki!
     * 詳細
 * xxx
 
-### NC1->NC2移行ツール（NCMigration）
+### 移行ツール（NC1->NC2）
 
-NCMigration1.0.3.zip<br>
-NCMigration1.0.3.tar.gz
+[NCMigration1.0.3.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NCMigration1.0.3.zip)<br>
+[NCMigration1.0.3.tar.gz](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NCMigration1.0.3.tar.gz)
 
 * NetCommons1コアパッケージ差分
-    * NetCommons-1.0.0_to_1.0.3.zip
-    * NetCommons-1.0.3_to_1.0.8.zip
-    * NetCommons-1.0.8_to_1.0.10.zip
-    * NetCommons-1.0.10_to_1.0.11.zip
-    * upgrade-1.1.1.zip
-    * NetCommons-1.1.0_to_1.1.2.zip
-    * NetCommons-1.1.2_to_1.1.3.zip
-    * NetCommons-1.1.3_to_1.1.4.zip
+    * [NetCommons-1.0.0_to_1.0.3.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.0_to_1.0.3.zip)
+    * [NetCommons-1.0.3_to_1.0.8.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.3_to_1.0.8.zip)
+    * [NetCommons-1.0.8_to_1.0.10.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.8_to_1.0.10.zip)
+    * [NetCommons-1.0.10_to_1.0.11.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.0.10_to_1.0.11.zip)
+    * [upgrade-1.1.1.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/upgrade-1.1.1.zip) NC1.0.11 -> NC1.1.0 ?
+    * [NetCommons-1.1.0_to_1.1.2.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.0_to_1.1.2.zip)
+    * [NetCommons-1.1.2_to_1.1.3.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.2_to_1.1.3.zip)
+    * [NetCommons-1.1.3_to_1.1.4.zip](https://github.com/netcommons/NetCommons2/wiki/download/NCMigration/NetCommons1/NetCommons-1.1.3_to_1.1.4.zip)
